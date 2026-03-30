@@ -1,0 +1,7 @@
+#define WIFI_SSID ""
+#define WIFI_PWD ""
+#define REFRESH_TOKEN ""
+#define CLIENT_ID ""
+#define CLIENT_SECRET ""
+#define CALENDAR_ID ""
+#define TASKLIST_ID ""
